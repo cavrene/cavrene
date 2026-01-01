@@ -4,6 +4,13 @@
 - 🔭 I'm currently interested in data visualization, research, and human-centered AI systems
 - 💬 I have experience with Python, analysis, and design-driven research artifacts
 
+This GitHub is mostly for:
+- small experiments
+- class-related code
+- occasional research or ML projects
+
+Most of my work lives in design docs, papers, and visual artifacts rather than large software systems.
+
 <!--
 **cavrene/cavrene** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
